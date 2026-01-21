@@ -1,3 +1,0 @@
-Roman, 1
-Bilim, 2
-Tarih, 3
